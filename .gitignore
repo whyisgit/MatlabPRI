@@ -1,0 +1,5 @@
+# Ignore generated files and logs
+*.asv
+*.log
+*.tmp
+demo2_output.txt
